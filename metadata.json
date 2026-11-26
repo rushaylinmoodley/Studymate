@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate",
+  "description": "AI-powered educational assistant helping students understand uploaded PDF study guides, ask grounded questions, generate summaries and quizzes, practice exams, and receive marking feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
